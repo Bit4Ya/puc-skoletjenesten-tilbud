@@ -1,0 +1,52 @@
+name: Hent tilbud
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # dagligt kl. 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hent-tilbud
+  cancel-in-progress: false
+
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Fejler scriptet, fejler jobbet, og tilbud.json er urørt.
+      - name: Kør hentejobbet
+        run: python3 hent_tilbud.py
+
+      - name: Commit og push ændringer
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Keepalive: GitHub slår planlagte workflows fra efter 60 dages inaktivitet.
+          # Er seneste commit over 30 dage gammel, opdateres sidst-tjekket.txt.
+          sidste=$(git log -1 --format=%ct)
+          nu=$(date +%s)
+          if [ $(( (nu - sidste) / 86400 )) -gt 30 ]; then
+            date -u +"%Y-%m-%d" > sidst-tjekket.txt
+          fi
+
+          git add tilbud.json sidst-tjekket.txt 2>/dev/null || git add tilbud.json
+          if git diff --cached --quiet; then
+            echo "Ingen ændringer."
+            exit 0
+          fi
+          git commit -m "Opdater tilbud ($(date -u +%Y-%m-%d))"
+          git push
