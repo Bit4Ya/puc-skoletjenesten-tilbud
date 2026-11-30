@@ -1,0 +1,844 @@
+{
+  "kilde": "https://www.skoletjenesten.dk/aabenraakommune",
+  "opdateret": "2026-11-30",
+  "antal": 93,
+  "tilbud": [
+    {
+      "titel": "Klimaforandringer og geologi (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/klimaforandringer-og-geologi-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2022-02/Klimaforandringer%20og%20geologi_0.jpg?itok=Yii4KdA_",
+      "alt": "klimaforandringerne og geologi",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2030-07-31"
+    },
+    {
+      "titel": "Jagten på fortiden (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/jagten-paa-fortiden-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2018-04/metal1.jpg?h=59d2f03c&itok=wm7ckgms",
+      "alt": "Metaldetektor på Kassø",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2029-07-31"
+    },
+    {
+      "titel": "Genforeningens Historie (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/genforeningens-historie-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2022-01/HISTORIE%203_0.jpg?itok=9Ko7af0-",
+      "alt": "Historien om genforeningen og Folkehjem",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2029-07-01"
+    },
+    {
+      "titel": "Hvem var X 38? (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/hvem-var-x-38-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-11/X38%20-%20Rygs%C3%A6g%202026.png?itok=0T0EsAR9",
+      "alt": "-",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-04-01"
+    },
+    {
+      "titel": "Interaktiv udstilling: Bævere – naturens byggemænd",
+      "url": "https://www.skoletjenesten.dk/tilbud/interaktiv-udstilling-baevere-naturens-byggemaend",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-11/B%C3%A6ver%20-%20Rygs%C3%A6k%202026.png?itok=03S8LEUa",
+      "alt": "-",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Musikstart for de yngste (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/musikstart-de-yngste-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-06/Musikstart%20for%20de%20yngste.png?itok=MPcoGKdT",
+      "alt": "Pige med trompet",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Dagtilbud",
+      "slut": "2027-07-15"
+    },
+    {
+      "titel": "Rytmerollinger (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/rytmerollinger-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-06/rytmerollinger%202026-06-17%20102108.png?itok=-2fhDYPk",
+      "alt": "Rytmerollinger",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Dagtilbud",
+      "slut": "2027-07-28"
+    },
+    {
+      "titel": "Rød løber i Aabenraa - Vis hvad I Cannes. 2027 (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/roed-loeber-i-aabenraa-vis-hvad-i-cannes-2027-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-06/Via%20hvad%20I%20Cannes%202026-06-17%20140855.png?itok=6bsjFXvK",
+      "alt": "Rød løber",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-04-30"
+    },
+    {
+      "titel": "Virksomhedsbesøg: Gråsten Landbrugsskole (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/virksomhedsbesoeg-graasten-landbrugsskole-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-11/logo-620x286.png?itok=rBblKah3",
+      "alt": "logo",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-03"
+    },
+    {
+      "titel": "Virksomhedsbesøg: ARWOS Spildevand - er det bare vand? (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/virksomhedsbesoeg-arwos-spildevand-er-det-bare-vand-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2022-01/spildevand_0.jpg?itok=y5HSCVB_",
+      "alt": "Spildevand og FN`s Verdensmål",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "Virksomhedsbesøg: Besøg genbrugspladserne ved Arwos (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/virksomhedsbesoeg-besoeg-genbrugspladserne-ved-arwos-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2019-11/saadan-bliver-det-nemt-at-affaldssortere.jpg?itok=hd5uZLEx",
+      "alt": "Arwos",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "Virksomhedsbesøg med Åben Virksomhed (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/virksomhedsbesoeg-med-aaben-virksomhed-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2024-05/dfdf_0.JPG?itok=BAxFzKlR",
+      "alt": "Elever på virksomhedsbesøg",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-31"
+    },
+    {
+      "titel": "Virksomhedsbesøg EUC Syd (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/virksomhedsbesoeg-euc-syd-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_158x158/public/2026-11/Untitled%202_1.png?itok=IEkAy_xd",
+      "alt": "logo",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-12-02"
+    },
+    {
+      "titel": "Virksomhedsbesøg – Kroppens rejse (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/virksomhedsbesoeg-kroppens-rejse-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2023-09/abenraa-860x645.jpg?itok=CzkqiPCo",
+      "alt": "virksomhedsbesøg på et plejehjem",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-10"
+    },
+    {
+      "titel": "Virksomhedsbesøg - HP Therkelsen - IT, logistik og transport. (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/virksomhedsbesoeg-hp-therkelsen-it-logistik-og-transport-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2018-01/IMG_0732.JPG?h=9c45aa52&itok=yRr6xe1a",
+      "alt": "jj",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "Virksomhedsbesøg – Biogas Kliplev (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/virksomhedsbesoeg-biogas-kliplev-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2024-05/biogas.jpg?itok=okx2YR-y",
+      "alt": "Biogas Kliplev ",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-12"
+    },
+    {
+      "titel": "Virksomhedsbesøg - Grusgraven Tinglev og Rødekro -Grusgravens hemmeligheder heder (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/virksomhedsbesoeg-grusgraven-tinglev-og-roedekro-grusgravens-hemmeligheder-heder-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2018-01/Grusgrav%20Tinglev.png?itok=8IT7PCzO",
+      "alt": "Elever i en grab",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "Vikingemuseum Hedeby (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/vikingemuseum-hedeby-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2023-05/ansichten_haeuser_17_.jpg?itok=Pp-1d9_d",
+      "alt": "Hus",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-06-30"
+    },
+    {
+      "titel": "Ung til ung (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/ung-til-ung-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2022-03/logo%20til%20skoletjenesten.jpg?h=93ef3735&itok=6uhj3uof",
+      "alt": "UNG TIL UNG",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-07-30"
+    },
+    {
+      "titel": "Vandhullet (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/vandhullet-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2022-02/vandhullet_0.jpg?itok=ZilC-s9W",
+      "alt": "Vandhullet",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2029-08-31"
+    },
+    {
+      "titel": "SSP oplæg til skolerne (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/ssp-oplaeg-til-skolerne-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2021-06/Untitled.png?h=7b555f5e&itok=bsZbU2uS",
+      "alt": "SSP",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2029-08-30"
+    },
+    {
+      "titel": "Skovlyst Naturskole (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/skovlyst-naturskole-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2019-10/B%C3%A6r.jpg?itok=r5PAiWP6",
+      "alt": "Bær",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2030-08-30"
+    },
+    {
+      "titel": "Skole-Kirke-Syds tilbud (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/skole-kirke-syds-tilbud-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2021-06/Untitled%202.png?h=84339887&itok=EMGIjAgR",
+      "alt": "Billede",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2030-08-10"
+    },
+    {
+      "titel": "Sikker Trafik LIVE - Mød en person med en synlig skade efter en trafikulykke (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/sikker-trafik-live-moed-en-person-med-en-synlig-skade-efter-en-trafikulykke-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2017-06/img_4361.jpg?itok=dWLm9uhQ",
+      "alt": "Sikker Trafik LIVE",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-12-30"
+    },
+    {
+      "titel": "Phänomenta (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/phanomenta-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2023-05/sdf.png?itok=MWwH80aT",
+      "alt": "phänomenta",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-06-30"
+    },
+    {
+      "titel": "Padel (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/padel-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2024-04/A-Sport-padel-padelbane-aabenraa-1430px%20%281%29.jpg?itok=3sxhGpvg",
+      "alt": "Aabenraa Padel",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2030-07-01"
+    },
+    {
+      "titel": "Nikotin (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/nikotin-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_158x158/public/2026-11/Untitled%202_1.png?itok=IEkAy_xd",
+      "alt": "logo",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2030-06-28"
+    },
+    {
+      "titel": "Naturwissenschaftliches Museum / Det Naturvidenskabelige Museum (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/naturwissenschaftliches-museum-det-naturvidenskabelige-museum-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2023-05/P1150226_Goldsuche_kl-51c1cc4d.jpg?itok=yedtlurM",
+      "alt": "guld",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-06-30"
+    },
+    {
+      "titel": "Multimar Wattforum (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/multimar-wattforum-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2024-02/sd.png?itok=TPTxHf0b",
+      "alt": "Multimar",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-06-30"
+    },
+    {
+      "titel": "Naturpatruljen rykker ud (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/naturpatruljen-rykker-ud-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2018-12/Mik.jpg?h=5cc73967&itok=a42E8d_z",
+      "alt": "Mik Haar",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-07-30"
+    },
+    {
+      "titel": "Lån en kompetence - Teknologiforståelse (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/laan-en-kompetence-teknologiforstaaelse-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2022-05/Untitled.png?itok=Nef1VlMG",
+      "alt": "Robot",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-06-30"
+    },
+    {
+      "titel": "Kend dine rettigheder i fritidsjob (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/kend-dine-rettigheder-i-fritidsjob-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2019-05/Fagbe%C3%A6gelsens%20skoletjeneste.png?itok=9B9br7QE",
+      "alt": "Fagbevægelsen skoletjeneste",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-12-30"
+    },
+    {
+      "titel": "Kelstrup Naturskole (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/kelstrup-naturskole-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2019-10/Naturskole1.jpg?itok=7ZUnO3Hx",
+      "alt": "Natur",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "JMG: Jacob Michelsens gård: Fra mælk til ost (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/jmg-jacob-michelsens-gaard-fra-maelk-til-ost-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_158x158/public/2026-11/Untitled%202_1.png?itok=IEkAy_xd",
+      "alt": "logo",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-11-01"
+    },
+    {
+      "titel": "JMG: Uld fra fæ til folk (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/jmg-uld-fra-fae-til-folk-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2018-09/kartning.png?itok=gxADxqpt",
+      "alt": "Uld kartning Skoletjenesten undervisningstilbud",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "JMG: Høst som i gamle dage (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/jmg-hoest-som-i-gamle-dage-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_158x158/public/2026-11/Untitled%202_1.png?itok=IEkAy_xd",
+      "alt": "logo",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "Introduktion til golf (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/introduktion-til-golf-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2017-03/Introduktion%20til%20golf%20i%20Soenderjyllands%20Golfklub.jpg?h=897ea586&itok=yLtMBMGj",
+      "alt": "Aabenraa_Kommune",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-12-31"
+    },
+    {
+      "titel": "Giv genbrugsmaterialer nyt liv (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/giv-genbrugsmaterialer-nyt-liv-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_158x158/public/2026-11/Untitled%202_1.png?itok=IEkAy_xd",
+      "alt": "logo",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-06-30"
+    },
+    {
+      "titel": "Fra kirkeby til stationsby (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/fra-kirkeby-til-stationsby-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2021-06/B55.jpg?itok=-wy28N2g",
+      "alt": "B55",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "Flensburger Schifffahrtsmuseum (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/flensburger-schifffahrtsmuseum-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2023-05/sdffs.png?itok=XixMUwJD",
+      "alt": "museum",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-06-30"
+    },
+    {
+      "titel": "En særlig fortælling om genforeningshistorien (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/en-saerlig-fortaelling-om-genforeningshistorien-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2019-01/Folkehjemmet%20aabenraa%20skoletjenesten%20undervusningstilbud.jpg?itok=L-L_j15K",
+      "alt": "Folkehjemmet aabenraa skoletjenesten undervusningstilbud",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "Emil Noldes magiske farver (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/emil-noldes-magiske-farver-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2023-03/Nolde1.jpg?itok=c5gj069c",
+      "alt": "Nolde",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-06-30"
+    },
+    {
+      "titel": "Dig og lokaldemokratiet (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/dig-og-lokaldemokratiet-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2017-05/R%C3%A5dhuset_0.jpg?h=191acd9f&itok=Wvk3zejN",
+      "alt": "rådhus",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-12-30"
+    },
+    {
+      "titel": "Danevirke Museum (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/danevirke-museum-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2021-09/DKFLU_Dannevirke_15MZ20190624-scaled.jpg?itok=hIpSgWMA",
+      "alt": "Danevirke Museum",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-06-30"
+    },
+    {
+      "titel": "Bliv klar til fremtiden som digital borger (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/bliv-klar-til-fremtiden-som-digital-borger-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2023-11/Undervisning%20-%20i%20aktion%20NY.jpg?itok=SqPgUuQP",
+      "alt": "Aabenraa Borgerservice",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "Dansk Skoleidræts tilbud (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/dansk-skoleidraets-tilbud-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2019-01/nr%204_0.png?itok=XBm6QKPP",
+      "alt": "Dansk Skoleidræt",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "Bliv en haj til matematik - spil bridge (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/bliv-en-haj-til-matematik-spil-bridge-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2017-10/Skolebrigde.jpg?h=a5643e17&itok=ktKNap01",
+      "alt": "Skolebridge",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "Billedforedrag Bylderup Sogn (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/billedforedrag-bylderup-sogn-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2021-06/B360.jpg?itok=A11-bJ1q",
+      "alt": "B360",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-12-30"
+    },
+    {
+      "titel": "Badminton - introduktion eller teknik (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/badminton-introduktion-eller-teknik-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2017-03/Badminton.jpg?h=d4e096fc&itok=1sJwzNGE",
+      "alt": "Aabenraa",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-12-31"
+    },
+    {
+      "titel": "Biens verden (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/biens-verden-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2017-10/bi%20og%20blomst_1.png?itok=d9Wy8IkQ",
+      "alt": "Bi ogblomst",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "Aabenraa og søfartshistorien (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/aabenraa-og-soefartshistorien-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2021-12/Jes-Jessen-1803.jpg?h=f7cbce6d&itok=2hp8UxBm",
+      "alt": "Aabenraa set fra Galgebakken 1803.",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Dagtilbud",
+      "slut": "2030-10-31"
+    },
+    {
+      "titel": "Unge på farten (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/unge-paa-farten-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_158x158/public/2019-04/Museum%20S%C3%B8nderjylland%20logo%20Skoletjenesten%20undervisningstilbud_6.jpg?itok=RZasXLhH",
+      "alt": "Museum Sønderjylland logo Skoletjenesten undervisningstilbud",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-07-01"
+    },
+    {
+      "titel": "Tegn og modellér en maske - Indskoling (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/tegn-og-modeller-en-maske-indskoling-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-06/Tegn%20og%20modell%C3%A9r%20en%20maske%202026-06-17%20103018_0.png?itok=-41u5akT",
+      "alt": "Maske",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-07-01"
+    },
+    {
+      "titel": "Tegn og modellér en maske (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/tegn-og-modeller-en-maske-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-06/Tegn%20og%20modell%C3%A9r%20en%20maske%202026-06-17%20103018.png?itok=96W0cz_q",
+      "alt": "Maske",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Dagtilbud",
+      "slut": "2027-07-15"
+    },
+    {
+      "titel": "Surrealistisk sansesjov – for indskolingen (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/surrealistisk-sansesjov-indskolingen-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-06/Surrealistisk%20sansesjov%202026-06-17%20110405.png?itok=vBm0h7FN",
+      "alt": "Barn på museum",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-07-01"
+    },
+    {
+      "titel": "Sans din knopskudte skole – forløb om arkitektur (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/sans-din-knopskudte-skole-forloeb-om-arkitektur-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-06/b%C3%B8rn%20der%20unders%C3%B8ger%202026-06-17%20114309.png?itok=NRQ8GZoC",
+      "alt": "Børn der undersøger",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-07-01"
+    },
+    {
+      "titel": "På langfart til Kina (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/paa-langfart-til-kina-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-03/20240410_095352.jpg?itok=BPHVbuok",
+      "alt": "Navigation er vigtigt",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2030-11-17"
+    },
+    {
+      "titel": "På eventyr med en skibskiste? (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/paa-eventyr-med-en-skibskiste-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-06/p%C3%A5%20eventyr%20%20med%20en%20skibskiste%202026-06-17%20103935.png?itok=vgGe0RKZ",
+      "alt": "Børn på museum",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Dagtilbud",
+      "slut": "2027-07-15"
+    },
+    {
+      "titel": "Havnerundfart på fødder (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/havnerundfart-paa-foedder-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-06/Havnerundfart%20p%C3%A5%20f%C3%B8dder%202026-06-17%20113249.png?itok=qllRcbFa",
+      "alt": "Havneliv",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-07-01"
+    },
+    {
+      "titel": "Løjt Land rundt på to hjul (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/loejt-land-rundt-paa-hjul-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-03/IMG_20220918_143322.jpg?itok=4qRbItYy",
+      "alt": "cykeltur   til Løjt land gør holdt forskellige steder ",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2030-10-30"
+    },
+    {
+      "titel": "Fisken svømmer i nyt vand (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/fisken-svoemmer-i-nyt-vand-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-06/Fisken%20sv%C3%B8mmer%20i%20nyt%20vand%202026-06-17%20112353.png?itok=Xaz5HuC2",
+      "alt": "Dreng på museum",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-07-01"
+    },
+    {
+      "titel": "Collagen – en splittet verden sættes sammen på ny? (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/collagen-en-splittet-verden-saettes-sammen-paa-ny-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-06/Collagen%202026-06-17%20141636.png?itok=OzOSJcAS",
+      "alt": "Collage",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-07-01"
+    },
+    {
+      "titel": "Aabenraas Forlishistorie (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/aabenraas-forlishistorie-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2017-03/aabenraas_forhistorie.jpg?h=ea642dd7&itok=TBpUr6dz",
+      "alt": "Aabenraas Forlishistorie",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    },
+    {
+      "titel": "Udforskerne (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/udforskerne-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2024-02/mikroskop.jpg?itok=87s-qIqc",
+      "alt": "Børn undersøger det digitale mikroskop og mulighederne",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Dagtilbud",
+      "slut": "2027-12-26"
+    },
+    {
+      "titel": "VR Universet (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/vr-universet-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2024-03/4719483.jpg?itok=quDS4zDv",
+      "alt": "VR Briller",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Dagtilbud",
+      "slut": "2026-12-18"
+    },
+    {
+      "titel": "Tegneserietalk for mellemtrinnet (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/tegneserietalk-mellemtrinnet-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-06/tegneserier%202.jpg?itok=WEm6zWCU",
+      "alt": "Tegneserier",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Skab en gyserbog sammen med Kunstig Intelligens for 6 klasse (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/skab-en-gyserbog-sammen-med-kunstig-intelligens-6-klasse-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-02/gyser.jpg?h=1ecf4139&itok=kbEnVLs-",
+      "alt": "Gyserbog",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Skab en gyserbog sammen med Kunstig Intelligens for udskoling (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/skab-en-gyserbog-sammen-med-kunstig-intelligens-udskoling-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-02/gyser.jpg?h=1ecf4139&itok=kbEnVLs-",
+      "alt": "Gyserbog",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Læseglæde-forløb til udskoling (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/laeseglaede-forloeb-til-udskoling-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-06/porcel%C3%A6nspigen%202.jpeg?itok=OmTyx7g6",
+      "alt": "Billede af en bog",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Læseklasse - for 4. klasser (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/laeseklasse-4-klasser-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2024-04/Laesesporet%201480x606.jpg?itok=4P3ZqRTK",
+      "alt": "Børn der læser, Læsesporet",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Læseglæde-forløb til indskoling (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/laeseglaede-forloeb-til-indskoling-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-06/edderkoppen%202.jpeg?itok=TpavBAxP",
+      "alt": "Billede af en bog",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Læseglæde-forløb til mellemtrin (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/laeseglaede-forloeb-til-mellemtrin-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-06/nattevagt%202.jpeg?itok=VB8gRVAB",
+      "alt": "Billede af en bog",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Lav dit eget eventyr (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/lav-dit-eget-eventyr-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-01/Der%20var%20engang.png?itok=Jr4shI0x",
+      "alt": "Lav dit eget eventyr",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Klassens Podcast - Udskoling (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/klassens-podcast-udskoling-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-05/Design%20uden%20navn%20%281%29.png?itok=mgDiJJB2",
+      "alt": "Podcaststudiet på Aabenraa Bibliotek ",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Kunstig intelligens – hvad, hvor og hvordan? For udskoling (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/kunstig-intelligens-hvad-hvor-og-hvordan-udskoling-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-02/AdobeStock_1721037549_Preview.jpeg?itok=BFeXxYkc",
+      "alt": "Kunstig Intelligens",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Klassens Podcast - Mellemtrin (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/klassens-podcast-mellemtrin-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-05/Design%20uden%20navn%20%281%29.png?itok=mgDiJJB2",
+      "alt": "Podcaststudiet på Aabenraa Bibliotek ",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Hjælp til projektopgave / eksamensprodukt (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/hjaelp-til-projektopgave-eksamensprodukt-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-12/F%C3%A5%20hj%C3%A6lp%20til%20produktet%20%281%29.png?itok=WDQK6_nn",
+      "alt": "Projektopgave",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Informationssøgning og kildekritik (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/informationssoegning-og-kildekritik-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2024-02/annie-spratt-Mmi_sUHNazo-unsplash.jpg?h=f7717b7a&itok=nL6X756f",
+      "alt": "Barn der læser på gulvet omgivet af bøger. Fundet på Unsplash.com",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Faglitteratur i spil (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/faglitteratur-i-spil-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2024-04/Billede%20af%20fagb%C3%B8ger%20og%20dukker.jpg?h=0caf7eae&itok=8FHTfWQO",
+      "alt": "Billede af fagbøger og dukketeaterdukker",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Escape the library (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/escape-library-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-09/escape%20billede.jpg?h=bbb6146e&itok=Hm8atQPj",
+      "alt": "Escape the library",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Demokrati fitness (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/demokrati-fitness-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-09/Plakat%20A3%20Bred%20DK%20-%2010.%20september%202026%20kl.%2010.32.24%20%282%29.png?h=af21d450&itok=E6-z1-xn",
+      "alt": "Demokratimuskler der kan trænes",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Digital trivsel/sociale medier (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/digital-trivselsociale-medier-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-06/sanket-mishra-R7aBdi5OHtA-unsplash.jpg?h=fc33f67b&itok=xv7b9M-T",
+      "alt": "Et barn der ligger med sin mobil og kigger på sociale medier.",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "De Små Ozobots (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/de-smaa-ozobots-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2024-03/56670_068171.jpg?itok=RZO5uTei",
+      "alt": "Ozobot",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Dagtilbud",
+      "slut": "2026-12-18"
+    },
+    {
+      "titel": "De små læser (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/de-smaa-laeser-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2026-04/de%20sm%C3%A5%20l%C3%A6ser.jpeg?itok=1-7WfWY5",
+      "alt": "Billedbøger",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Dagtilbud",
+      "slut": "2028-12-20"
+    },
+    {
+      "titel": "Børnenes nytårstale (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/boernenes-nytaarstale-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-12/Design%20uden%20navn.jpg?itok=6HUQ8E_z",
+      "alt": "Plakat fra Børnenes nytårstale, der viser et barn, der holder tale for andre børn",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Børnesang og Billedbog (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/boernesang-og-billedbog-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-07/Billeder%20til%20skoletjenesten.jpg?itok=CTe-Uwm0",
+      "alt": "Bøger, klokkespil, maracas og hånddukker",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Dagtilbud",
+      "slut": "2026-12-31"
+    },
+    {
+      "titel": "Booktasting for udskolingen (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/booktasting-udskolingen-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-05/booktasting.png?itok=cai7NfBJ",
+      "alt": "Menukort til Booktasting",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Booktalk for mellemtrinnet (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/booktalk-mellemtrinnet-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2023-06/Bog%2C-himmel%2C-blomster_Aabenraa_bibliotekerne.jpg?h=5171f2a1&itok=lJKunvjI",
+      "alt": "Bog, himmel, blomster",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Biblioteksbesøg med posteløb for mellemtrinnet (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/biblioteksbesoeg-med-posteloeb-mellemtrinnet-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-05/l%C3%A6seklasse2.png?itok=WMM_jlFX",
+      "alt": "Bøger",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Booktalk for indskolingen (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/booktalk-indskolingen-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2023-06/Bog%2C-himmel%2C-blomster_Aabenraa_bibliotekerne.jpg?h=5171f2a1&itok=lJKunvjI",
+      "alt": "Bog, himmel, blomster",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-26"
+    },
+    {
+      "titel": "Biblioteksbesøg med højtlæsning for indskolingen (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/biblioteksbesoeg-med-hoejtlaesning-indskolingen-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2017-03/Hoejtlaesning%20%20%20Kom%20og%20faa%20en%20historie.jpg?h=f31e0e0e&itok=x52W5zKF",
+      "alt": "Aabenraa_biblioteker",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2027-06-25"
+    },
+    {
+      "titel": "Bee-Bots (Hos jer eller på biblioteket) (BIB)",
+      "url": "https://www.skoletjenesten.dk/tilbud/bee-bots-hos-jer-eller-paa-biblioteket-bib",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2024-02/Billede4.jpg?h=87880ac2&itok=wVPoI_aL",
+      "alt": "Her ser du 2 Bee-bots",
+      "udbyder": "Kulturhuse & Biblioteker Aabenraa",
+      "maalgruppe": "Dagtilbud",
+      "slut": "2027-12-18"
+    },
+    {
+      "titel": "Skattejagt på Søfartsmuseet (MSJ)",
+      "url": "https://www.skoletjenesten.dk/tilbud/skattejagt-paa-soefartsmuseet-msj",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2025-08/20240410_095352.jpg?itok=7G-Oyadj",
+      "alt": "rundt i udstillingerne ",
+      "udbyder": "Museum Sønderjylland - Kulturhistorie Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2028-12-30"
+    }
+  ]
+}
