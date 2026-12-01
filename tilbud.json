@@ -1,8 +1,17 @@
 {
   "kilde": "https://www.skoletjenesten.dk/aabenraakommune",
-  "opdateret": "2026-11-30",
-  "antal": 93,
+  "opdateret": "2026-12-01",
+  "antal": 94,
   "tilbud": [
+    {
+      "titel": "Mit historiske sted (PUC)",
+      "url": "https://www.skoletjenesten.dk/tilbud/mit-historiske-sted-puc",
+      "billede": "https://www.skoletjenesten.dk/sites/default/files/styles/crop_620x285/public/2017-08/tinglev%20jernbane_0.jpg?itok=QsXDn_C4",
+      "alt": "Jernebane",
+      "udbyder": "Pædagogisk UdviklingsCenter Aabenraa",
+      "maalgruppe": "Grundskolen",
+      "slut": "2029-07-31"
+    },
     {
       "titel": "Klimaforandringer og geologi (PUC)",
       "url": "https://www.skoletjenesten.dk/tilbud/klimaforandringer-og-geologi-puc",
